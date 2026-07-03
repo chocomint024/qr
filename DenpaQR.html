@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>QR生成ツール</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>QR生成ツール</h1>
+
+    <div class="card">
+
+        <label>
+
+            変換code
+
+            <input
+                type="text"
+                id="playerId"
+                placeholder="例 : cc0db7">
+
+        </label>
+
+        <label>
+
+            目標のRSID
+
+            <input
+                type="text"
+                id="targetRsid"
+                placeholder="例 : aoFMuZ">
+
+        </label>
+
+        <button id="generateButton">
+
+            QRコードを生成
+
+        </button>
+
+    </div>
+
+    <div id="status"></div>
+
+    <div class="result">
+
+        <img
+            id="qrImage"
+            style="display:none;">
+
+    </div>
+
+    <pre id="log"></pre>
+
+</div>
+
+<!-- QRCodeライブラリ -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
